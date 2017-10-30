@@ -1,5 +1,8 @@
 # Git tutorial
+1. Git general guide
 http://rogerdudler.github.io/git-guide/
+2. Git pull request guide
+https://help.github.com/articles/creating-a-pull-request/
 
 # Spring tutorials
 1. Spring Boot
