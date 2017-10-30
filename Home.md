@@ -9,7 +9,9 @@ https://help.github.com/articles/creating-a-pull-request/
 https://spring.io/guides/gs/spring-boot/
 2. Spring Data
 https://spring.io/guides/gs/accessing-data-jpa/
-3. Other Spring tutorials
+3. Thymeleaf tutorial (to be used for html templating)
+http://www.mkyong.com/spring-boot/spring-boot-hello-world-example-thymeleaf/
+4. Other Spring tutorials
 http://www.baeldung.com/spring-tutorial
 
 # jUnit 5
