@@ -3,6 +3,8 @@
 http://rogerdudler.github.io/git-guide/
 2. Git pull request guide
 https://help.github.com/articles/creating-a-pull-request/
+3. Git update GitHub fork
+https://help.github.com/articles/merging-an-upstream-repository-into-your-fork/
 
 # Spring tutorials
 1. Spring Boot
